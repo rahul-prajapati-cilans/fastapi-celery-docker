@@ -1,0 +1,15 @@
+venv
+.venv
+__pycache__
+*.pyc
+.git
+.gitignore
+.env
+.env.*
+*.md
+celerybeat-schedule
+celerybeat.pid
+.pytest_cache
+.coverage
+htmlcov
+*.log
